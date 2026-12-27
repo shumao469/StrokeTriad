@@ -1,4 +1,4 @@
-# StrokeTriad figure 1 C–E reproducibility
+# StrokeTriad 
 
 This package reproduces the descriptive, slice-level analyses in panels C–E. It uses the NCCT Images archive (Zenodo DOI 10.5281/zenodo.21162781, CC BY 4.0 as stated by the source) and the corrected CAULE-ANOM.xlsx workbook supplied directly by the dataset authors. The image archive is available from the source dataset. The corrected workbook was supplied directly by the dataset authors and is not included. Request the corrected workbook from the data providers and confirm permission for your use. The source dataset licence is not assumed to cover redistribution of the separate correction. Do not publish personal correspondence or individual images without appropriate permission.
 
