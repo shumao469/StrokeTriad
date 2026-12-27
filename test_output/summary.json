@@ -1,0 +1,48 @@
+{
+  "source_images": 7965,
+  "patient_prefixes": 99,
+  "unique_image_byte_hashes": 7636,
+  "duplicate_copies_removed": 329,
+  "conflicting_content_groups_excluded": 26,
+  "eligible_unique_slices": 7610,
+  "linked_identifier_groups": 69,
+  "mixed_groups": 51,
+  "category_counts": {
+    "i": 1023,
+    "h": 376,
+    "both": 87,
+    "none": 6124
+  },
+  "sensitivity": [
+    [
+      "all_components",
+      51,
+      69,
+      4874,
+      6124
+    ],
+    [
+      "exclude_largest_by_slice_count",
+      50,
+      68,
+      3852,
+      5102
+    ],
+    [
+      "exclude_two_largest_by_slice_count",
+      49,
+      67,
+      3163,
+      4413
+    ],
+    [
+      "one_prefix_components_only",
+      44,
+      61,
+      2556,
+      3611
+    ]
+  ],
+  "archive_sha256": "e2e45ae95d8e0e0e95fc30728f4e1312404872a093404af47f4dca609c323b14",
+  "workbook_sha256": "3722573a45cd860c739619efc45b1aed26f2a455b17ce3da428a8d8691417fba"
+}

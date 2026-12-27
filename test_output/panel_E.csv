@@ -1,0 +1,5 @@
+scope,mixed_groups,total_groups,negative_slices_in_mixed_groups,total_negative_slices
+all_components,51,69,4874,6124
+exclude_largest_by_slice_count,50,68,3852,5102
+exclude_two_largest_by_slice_count,49,67,3163,4413
+one_prefix_components_only,44,61,2556,3611
