@@ -1,7 +1,6 @@
 # StrokeTriad 
 
-This package reproduces the descriptive, slice-level analyses in panels C–E. It uses the NCCT Images archive (Zenodo DOI 10.5281/zenodo.21162781, CC BY 4.0 as stated by the source) and the corrected CAULE-ANOM.xlsx workbook supplied directly by the dataset authors. The image archive is available from the source dataset. The corrected workbook was supplied directly by the dataset authors and is not included. Request the corrected workbook from the data providers and confirm permission for your use. The source dataset licence is not assumed to cover redistribution of the separate correction. Do not publish personal correspondence or individual images without appropriate permission.
-
+This package reproduces the slice-level analyses. It uses the NCCT Images archive (Zenodo DOI 10.5281/zenodo.21162781, CC BY 4.0 as stated by the source) and the corrected CAULE-ANOM.xlsx workbook supplied directly by the dataset authors. The image archive is available from the source dataset. The corrected workbook was supplied directly by the dataset authors and is not included. Request the corrected workbook from the data providers and confirm permission. The source dataset licence is not assumed to cover redistribution of the separate correction. 
 ## Run
 
 Install Python 3.10 or later and run `python -m pip install -r requirements.txt`. Provide the exact release archive and the corrected workbook. Both SHA-256 checks are enforced before analysis. The workbook originally included in the archive is not the corrected version. `test_output/` contains the verified aggregate output for comparison.
@@ -10,7 +9,7 @@ Install Python 3.10 or later and run `python -m pip install -r requirements.txt`
 python reproduce.py --archive "path/to/NCCT Images.zip" --workbook "path/to/CAULE-ANOM.xlsx" --output output
 ```
 
-Input archive SHA-256 `e2e45ae95d8e0e0e95fc30728f4e1312404872a093404af47f4dca609c323b14`.
+Input SHA-256 `e2e45ae95d8e0e0e95fc30728f4e1312404872a093404af47f4dca609c323b14`.
 Corrected workbook SHA-256 `3722573a45cd860c739619efc45b1aed26f2a455b17ce3da428a8d8691417fba`.
 
 ## Method
@@ -25,4 +24,3 @@ These connected groups are analysis units, not verified independent patients or 
 
 Source dataset: https://doi.org/10.5281/zenodo.21162781. The data providers explained the 000036/000037 annotation-key interchange affecting 62 records and supplied the corrected table directly. The code reads that table as supplied and does not apply a second swap. The workbook preserves its original metadata. Figure panels F–G are published external summaries and are not reproduced by this package. The study-level reference standard and clinical workflow outcomes are not established by these slice annotations.
 
-This repository distributes code and aggregate tables only. The corrected workbook and source images are excluded.
